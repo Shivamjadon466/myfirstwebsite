@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171719"/>
+      <stop offset="100%" stop-color="#222226"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF552E" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FF552E" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="690" cy="80" r="190" fill="#FF552E" fill-opacity="0.16"/>
+  <circle cx="100" cy="520" r="200" fill="#F2EADD" fill-opacity="0.06"/>
+
+  <!-- Glass Monitor Frame -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="62" width="672" height="444" rx="20" fill="#0E0E10" stroke="#F2EADD" stroke-opacity="0.18"/>
+    <rect x="76" y="74" width="648" height="420" rx="12" fill="#171719"/>
+  </g>
+
+  <!-- Sidebar -->
+  <path d="M76 86C76 79.373 81.373 74 88 74H212V494H88C81.373 494 76 488.627 76 482V86Z" fill="#111113"/>
+  <line x1="212" y1="74" x2="212" y2="494" stroke="#F2EADD" stroke-opacity="0.1"/>
+  <rect x="96" y="96" width="28" height="28" rx="8" fill="#FF552E"/>
+  <path d="M104 117V103H107.2L113.8 112.4V103H117V117H113.8L107.2 107.6V117H104Z" fill="#171719"/>
+  <rect x="132" y="103" width="54" height="8" rx="4" fill="#F2EADD"/>
+  <rect x="132" y="116" width="38" height="5" rx="2.5" fill="#FF552E" fill-opacity="0.85"/>
+
+  <!-- Sidebar nav -->
+  <rect x="94" y="152" width="100" height="32" rx="9" fill="#FF552E" fill-opacity="0.18" stroke="#FF552E" stroke-opacity="0.4"/>
+  <circle cx="110" cy="168" r="5" fill="#FF552E"/>
+  <rect x="124" y="164" width="54" height="8" rx="4" fill="#F2EADD"/>
+
+  <circle cx="110" cy="206" r="5" fill="#716B62"/>
+  <rect x="124" y="202" width="48" height="8" rx="4" fill="#9F9585"/>
+
+  <circle cx="110" cy="242" r="5" fill="#716B62"/>
+  <rect x="124" y="238" width="60" height="8" rx="4" fill="#9F9585"/>
+
+  <circle cx="110" cy="278" r="5" fill="#716B62"/>
+  <rect x="124" y="274" width="44" height="8" rx="4" fill="#9F9585"/>
+
+  <circle cx="110" cy="314" r="5" fill="#716B62"/>
+  <rect x="124" y="310" width="56" height="8" rx="4" fill="#9F9585"/>
+
+  <rect x="94" y="422" width="100" height="52" rx="10" fill="#1F1F23" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="106" y="434" width="48" height="7" rx="3.5" fill="#FF552E"/>
+  <rect x="106" y="449" width="76" height="6" rx="3" fill="#F2EADD" fill-opacity="0.35"/>
+  <rect x="106" y="459" width="56" height="6" rx="3" fill="#F2EADD" fill-opacity="0.75"/>
+
+  <!-- Topbar -->
+  <rect x="213" y="74" width="511" height="54" fill="#1A1A1D"/>
+  <line x1="212" y1="128" x2="724" y2="128" stroke="#F2EADD" stroke-opacity="0.1"/>
+  <rect x="234" y="95" width="128" height="12" rx="6" fill="#F2EADD"/>
+  <rect x="520" y="90" width="110" height="22" rx="11" fill="#F2EADD" fill-opacity="0.08" stroke="#F2EADD" stroke-opacity="0.14"/>
+  <rect x="642" y="88" width="62" height="26" rx="13" fill="#FF552E"/>
+
+  <!-- KPI Cards -->
+  <rect x="234" y="148" width="150" height="82" rx="14" fill="#202024" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="250" y="164" width="64" height="7" rx="3.5" fill="#9F9585"/>
+  <text x="250" y="199" fill="#F2EADD" font-family="system-ui, sans-serif" font-size="22" font-weight="800">$482K</text>
+  <rect x="250" y="209" width="56" height="13" rx="6.5" fill="#FF552E" fill-opacity="0.2"/>
+  <text x="260" y="218.5" fill="#FF7856" font-family="system-ui, sans-serif" font-size="9" font-weight="700">+24.8%</text>
+
+  <rect x="396" y="148" width="150" height="82" rx="14" fill="#202024" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="412" y="164" width="68" height="7" rx="3.5" fill="#9F9585"/>
+  <text x="412" y="199" fill="#F2EADD" font-family="system-ui, sans-serif" font-size="22" font-weight="800">1,842</text>
+  <rect x="412" y="209" width="56" height="13" rx="6.5" fill="#F2EADD" fill-opacity="0.14"/>
+  <text x="422" y="218.5" fill="#F2EADD" font-family="system-ui, sans-serif" font-size="9" font-weight="700">+18.2%</text>
+
+  <rect x="558" y="148" width="146" height="82" rx="14" fill="#F2EADD"/>
+  <rect x="574" y="164" width="72" height="7" rx="3.5" fill="#716B62"/>
+  <text x="574" y="199" fill="#171719" font-family="system-ui, sans-serif" font-size="22" font-weight="800">98.4%</text>
+  <rect x="574" y="209" width="62" height="13" rx="6.5" fill="#FF552E"/>
+  <text x="585" y="218.5" fill="#F2EADD" font-family="system-ui, sans-serif" font-size="9" font-weight="700">On-Time</text>
+
+  <!-- Main Chart Card -->
+  <rect x="234" y="248" width="302" height="152" rx="14" fill="#202024" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="252" y="264" width="104" height="9" rx="4.5" fill="#F2EADD"/>
+  <line x1="252" y1="314" x2="516" y2="314" stroke="#F2EADD" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="252" y1="346" x2="516" y2="346" stroke="#F2EADD" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="252" y1="378" x2="516" y2="378" stroke="#F2EADD" stroke-opacity="0.12" stroke-width="1"/>
+
+  <path d="M252 365 C284 352 308 328 342 336 C376 344 402 296 436 306 C468 316 490 278 516 286 L516 378 L252 378 Z" fill="url(#orangeGrad)"/>
+  <path d="M252 365 C284 352 308 328 342 336 C376 344 402 296 436 306 C468 316 490 278 516 286" stroke="#FF552E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="436" cy="306" r="5" fill="#171719" stroke="#FF552E" stroke-width="3"/>
+  <circle cx="516" cy="286" r="5" fill="#F2EADD" stroke="#FF552E" stroke-width="2.5"/>
+
+  <!-- Bar chart card -->
+  <rect x="550" y="248" width="154" height="152" rx="14" fill="#202024" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="568" y="264" width="76" height="9" rx="4.5" fill="#F2EADD"/>
+  <rect x="572" y="338" width="16" height="40" rx="5" fill="#F2EADD" fill-opacity="0.18"/>
+  <rect x="598" y="318" width="16" height="60" rx="5" fill="#F2EADD" fill-opacity="0.4"/>
+  <rect x="624" y="302" width="16" height="76" rx="5" fill="#F2EADD" fill-opacity="0.85"/>
+  <rect x="650" y="288" width="16" height="90" rx="5" fill="#FF552E"/>
+  <rect x="676" y="324" width="16" height="54" rx="5" fill="#FF7856" fill-opacity="0.65"/>
+
+  <!-- Bottom Table -->
+  <rect x="234" y="416" width="470" height="62" rx="14" fill="#202024" stroke="#F2EADD" stroke-opacity="0.12"/>
+  <rect x="252" y="432" width="84" height="8" rx="4" fill="#F2EADD"/>
+  <rect x="366" y="432" width="66" height="8" rx="4" fill="#9F9585"/>
+  <rect x="462" y="432" width="78" height="8" rx="4" fill="#9F9585"/>
+  <rect x="614" y="428" width="68" height="16" rx="8" fill="#FF552E" fill-opacity="0.22"/>
+  <line x1="252" y1="450" x2="684" y2="450" stroke="#F2EADD" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="252" y="458" width="102" height="7" rx="3.5" fill="#9F9585"/>
+  <rect x="366" y="458" width="52" height="7" rx="3.5" fill="#F2EADD" fill-opacity="0.25"/>
+  <rect x="462" y="458" width="68" height="7" rx="3.5" fill="#F2EADD" fill-opacity="0.25"/>
+  <rect x="614" y="455" width="68" height="14" rx="7" fill="#F2EADD" fill-opacity="0.14"/>
+
+  <!-- Stand -->
+  <rect x="352" y="506" width="96" height="26" rx="4" fill="#26262B"/>
+  <rect x="306" y="530" width="188" height="12" rx="6" fill="#323238" stroke="#F2EADD" stroke-opacity="0.12"/>
+</svg>

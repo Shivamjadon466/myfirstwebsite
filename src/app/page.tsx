@@ -1,69 +1,94 @@
-import Image from "next/image";
+import React from "react";
+import { HeroSection } from "@/components/sections/HeroSection";
+import { TrustStrip } from "@/components/sections/TrustStrip";
+import { ServicesGrid } from "@/components/sections/ServicesGrid";
+import { CompanyIntro } from "@/components/sections/CompanyIntro";
+import { ProcessSteps } from "@/components/sections/ProcessSteps";
+import { PortfolioPreview } from "@/components/sections/PortfolioPreview";
+import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import { FaqSection } from "@/components/sections/FaqSection";
+import { ContactForm } from "@/components/sections/ContactForm";
+import { CtaBanner } from "@/components/sections/CtaBanner";
+import { SITE_CONFIG } from "@/data/site";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <HeroSection />
+      <TrustStrip />
+      <ServicesGrid />
+      <CompanyIntro />
+      <ProcessSteps />
+      <PortfolioPreview />
+      <TestimonialsSection />
+      <FaqSection />
+
+      {/* Home Contact Section */}
+      <section className="py-20 lg:py-24 bg-charcoal-subtle border-t border-[#F2EADD]/10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div className="lg:col-span-5 space-y-6">
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#FF552E]/12 border border-[#FF552E]/30 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#FF7856]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#FF552E]" />
+                Start a Conversation
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2EADD] leading-tight">
+                Tell Us About Your Next Big Goal
+              </h2>
+              <p className="text-base leading-relaxed text-[#C8BCA8]">
+                Whether you need high-ROAS Google Ads, a custom AI chatbot, an enterprise
+                ERP/CRM platform, or a new website, our team responds within one business day.
+              </p>
+
+              <div className="space-y-3.5 pt-2">
+                {[
+                  { icon: Mail, label: "Email Us", value: SITE_CONFIG.email, href: `mailto:${SITE_CONFIG.email}` },
+                  { icon: Phone, label: "Call Directly", value: SITE_CONFIG.phone, href: `tel:${SITE_CONFIG.phone}` },
+                  { icon: MapPin, label: "Headquarters", value: SITE_CONFIG.address },
+                  { icon: Clock, label: "Working Hours", value: SITE_CONFIG.hours },
+                ].map((item) => (
+                  <div
+                    key={item.label}
+                    className="glass-card flex items-start gap-3.5 rounded-2xl p-4"
+                  >
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FF552E]/15 border border-[#FF552E]/30 text-[#FF552E]">
+                      <item.icon className="h-4.5 w-4.5" />
+                    </div>
+                    <div>
+                      <p className="text-[11px] font-bold uppercase tracking-wider text-[#9F9585]">
+                        {item.label}
+                      </p>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          className="text-sm font-semibold text-[#F2EADD] hover:text-[#FF7856] transition-colors"
+                        >
+                          {item.value}
+                        </a>
+                      ) : (
+                        <p className="text-sm font-semibold text-[#F2EADD]">{item.value}</p>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-7 glass-card-strong rounded-3xl p-6 sm:p-9">
+              <h3 className="text-xl font-extrabold text-[#F2EADD] mb-1.5">
+                Send Us a Quick Message
+              </h3>
+              <p className="text-sm text-[#C8BCA8] mb-6">
+                Fill in the details below and a senior strategist will get right back to you.
+              </p>
+              <ContactForm compact />
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      <CtaBanner />
+    </>
   );
 }
